@@ -1,9 +1,17 @@
-# UE0184 I2C Protocol Checklist
+# UE0184 I2C Interface
 
-No firmware profile has been verified for this draft.
+## Bus and Identity
 
-1. Record the firmware version, factory 7-bit address, bus rate and transaction timing.
-2. Check DDP support, device ID and capability flags against the firmware.
-3. Document each supported command with its selector, payload, byte order, response length and error cases.
-4. Confirm axis order, polarity, center, endpoints, resolution and any switch input.
-5. Include a successful transaction and a failure trace from the same board revision.
+The schematic shows the I2C bus at J1, J5. The factory address, firmware version, DDP support and Device ID are pending verification.
+
+## Transactions
+
+Record the clock rate, transaction order, response delay and byte order from the firmware. Include one successful exchange and one failure trace from the same board revision.
+
+## Common Commands
+
+Check which identification, capability and address commands the firmware supports. Selector values and response lengths are unverified.
+
+## Module Commands
+
+For UE0184, confirm axis order, polarity, center, endpoints, resolution and any switch input. Document the selector, payload, response length and error handling for each supported command.
