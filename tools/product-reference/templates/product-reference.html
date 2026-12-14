@@ -10,7 +10,8 @@
   $endfor$
   <style>
     @page {
-      @bottom-right { content: "V$version$  ·  $date$"; }
+      @top-right { content: "DevLab · MPN: $mpn$"; }
+      @bottom-right { content: "Draft  ·  $date$"; }
     }
   </style>
 </head>
@@ -25,33 +26,17 @@
       <p class="cover__eyebrow">UNIT ELECTRONICS · DEVLAB ECOSYSTEM</p>
       <h1>$title$</h1>
       <p class="cover__part">MPN: $mpn$</p>
-      <p class="cover__version">Version $version$</p>
-    </div>
-
-    <div class="cover__visual">
-      <div class="cover__halo"></div>
-      <img
-        src="hardware/resources/unit_top_v_1_0_ue0164_i2c_ldr_light_sensor_3d.png"
-        alt="UE0164 LDR Photoresistor Light Sensor top view">
+      <p class="cover__version">Draft for review</p>
     </div>
 
     <div class="cover__summary">
-      <p>
-        GT36537 ambient-light module with an onboard I2C interface,
-        Qwiic expansion, and direct analog access.
-      </p>
-      <div class="cover__tags">
-        <span>GT36537</span>
-        <span>I2C + ANALOG</span>
-        <span>QWIIC</span>
-        <span>DEVLAB ECOSYSTEM</span>
-        <span>ATOM FAMILY</span>
-      </div>
+      <p>Read joystick movement through I2C or the raw interface.</p>
+      <p>Wiring, ratings and firmware are unverified.</p>
     </div>
 
     <div class="cover__footer">
-      <span>UNIT Electronics® · DevLab Ecosystem · Atom Family</span>
-      <span>Released $date$</span>
+      <span>UNIT Electronics® · DevLab Ecosystem</span>
+      <span>Updated $date$</span>
     </div>
   </section>
 

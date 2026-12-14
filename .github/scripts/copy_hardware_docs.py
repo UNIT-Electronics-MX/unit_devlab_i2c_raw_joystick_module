@@ -91,9 +91,9 @@ def classify_resource(name, extension):
 
     if "product_reference" in lower_name or "product-reference" in lower_name:
         category = "Product documents"
-        title = "Product Reference"
+        title = "Product Reference — Draft" if "_draft_" in lower_name else "Product Reference"
         description = (
-            "Publication-ready product reference"
+            "Product reference PDF"
             if extension == ".pdf"
             else "Editable product reference"
         )
@@ -117,10 +117,14 @@ def classify_resource(name, extension):
     elif "_top_" in lower_name:
         category = "Board views"
         title = "Top View"
+        if lower_name.endswith(("_2d.png", "_3d.png")):
+            title += " — " + Path(name).stem[-2:].upper()
         description = "Top-side board view"
     elif "_btm_" in lower_name or "_bottom_" in lower_name:
         category = "Board views"
         title = "Bottom View"
+        if lower_name.endswith(("_2d.png", "_3d.png")):
+            title += " — " + Path(name).stem[-2:].upper()
         description = "Bottom-side board view"
     elif extension in CAD_EXTENSIONS:
         category = "CAD and design files"
@@ -224,7 +228,7 @@ def scan_published_files():
     for root, dirs, names in os.walk(DOCS_HARDWARE_DIR):
         dirs.sort()
         for name in sorted(names):
-            if name.lower() == "schematics_icon.jpg":
+            if name.startswith(".") or name.lower() == "schematics_icon.jpg":
                 continue
             files.append(describe_file(Path(root) / name))
     return sorted(
