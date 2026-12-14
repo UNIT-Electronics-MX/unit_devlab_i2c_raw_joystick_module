@@ -1,7 +1,7 @@
 ## **8 Reference Documentation**
 
-[Product repository for UE0184](https://github.com/UNIT-Electronics-MX/unit_devlab_i2c_raw_joystick_module)
+UE0184 · DevLab I2C/Raw Joystick Module
 
-[Electrical schematic](https://github.com/UNIT-Electronics-MX/unit_devlab_i2c_raw_joystick_module/blob/main/hardware/unit_sch_v_1_0_0_ue0184_i2c_joystick_module.pdf) · [Board views](https://github.com/UNIT-Electronics-MX/unit_devlab_i2c_raw_joystick_module/tree/main/hardware/resources)
+[Electrical schematic](https://github.com/UNIT-Electronics-MX/unit_devlab_i2c_raw_joystick_module/blob/main/hardware/unit_sch_v_1_0_0_ue0184_i2c_joystick_module.pdf) · Rev. 1.0.0
 
-Add the pinouts and firmware sources when verified.
+The schematic identifies the signal names and connector numbers used in Chapter 4.

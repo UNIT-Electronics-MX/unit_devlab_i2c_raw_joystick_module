@@ -1,3 +1,7 @@
 ## **7 Company Information**
 
-UNIT Electronics · DevLab
+| Item | Information |
+|---|---|
+| Manufacturer | UNIT Electronics |
+| Product line | DevLab |
+| Website | [UNIT Electronics](https://uelectronics.com/) |
