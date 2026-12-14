@@ -35,8 +35,6 @@ The **DevLab I2C/Raw Joystick Module** (UE0184) tracks movement on two axes and 
 
 The joystick produces two analog signals, `VRX` and `VRY`, and a switch signal, `SW`. A host can use the raw signals or the onboard I2C controller.
 
-See the [functional overview](tools/product-reference/chapters/03-functional-overview.md) and [Product Reference source](tools/product-reference/README.md).
-
 ## Applications
 
 - Two-axis cursor movement.
